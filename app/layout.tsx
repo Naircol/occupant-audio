@@ -3,6 +3,12 @@ import "./globals.css";
 import Header from "./components/Header/Header";
 import localFont from "next/font/local";
 import Nav from "./components/Nav/Nav";
+import { JetBrains_Mono, Nunito_Sans } from "next/font/google";
+import { cn } from "@/lib/utils";
+
+const nunitoSansHeading = Nunito_Sans({subsets:['latin'],variable:'--font-heading'});
+
+const jetbrainsMono = JetBrains_Mono({subsets:['latin'],variable:'--font-mono'});
 
 const montserrat = localFont({
   src: [
@@ -15,6 +21,11 @@ const montserrat = localFont({
       path: "../public/fonts/Montserrat/Montserrat-Light.ttf",
       weight: "300",
       style: "normal",
+    },
+    {
+      path: "../public/fonts/Montserrat/Montserrat-Bold.ttf",
+      weight: "700",
+      style: "bold",
     }
   ],
   display: "swap",
@@ -42,11 +53,15 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${montserrat.variable} ${rasa.variable} ${taviraj.variable} h-full antialiased`}
+      className={cn("h-full", "antialiased", montserrat.variable, rasa.variable, taviraj.variable, "font-mono", jetbrainsMono.variable, nunitoSansHeading.variable)}
     >
       <body className="min-h-full flex flex-col">
-        <Header />
-        <Nav />
+        <div className="navAndHeader">
+          <Nav />
+          <Header />
+          <div style={{ width: "65px" }}>.......</div>
+        </div>
+        
         {children}
       </body>
     </html>

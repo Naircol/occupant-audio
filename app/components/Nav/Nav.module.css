@@ -1,0 +1,8 @@
+.trigger {
+  border-width: 2px;
+  border-style: solid;
+  border-color: var(--sidebar-primary);
+  color: var(--foreground);
+  padding: 8px 16px;
+  cursor: pointer;
+}

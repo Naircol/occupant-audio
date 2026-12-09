@@ -1,14 +1,26 @@
 import React from "react";
 import styles from "./Nav.module.css";
+import {
+  Sheet,
+  SheetClose,
+  SheetContent,
+  SheetDescription,
+  SheetFooter,
+  SheetHeader,
+  SheetTitle,
+  SheetTrigger,
+} from "@/components/ui/sheet";
 
 export default function Nav() {
   return (
-    <nav className={styles.nav}>
-      <ul>
-        <li>Home</li>
-        <li>About</li>
-        <li>Contact</li>
-      </ul>
-    </nav>
+    <Sheet>
+      <SheetTrigger className={styles.trigger}>Nav</SheetTrigger>
+      <SheetContent>
+        <SheetHeader>
+          <SheetTitle>Are you absolutely sure?</SheetTitle>
+          <SheetDescription>This action cannot be undone.</SheetDescription>
+        </SheetHeader>
+      </SheetContent>
+    </Sheet>
   );
 }

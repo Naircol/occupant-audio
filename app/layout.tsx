@@ -1,15 +1,36 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Header from "./components/Header/Header";
+import localFont from "next/font/local";
+import Nav from "./components/Nav/Nav";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
+const montserrat = localFont({
+  src: [
+    {
+      path: "../public/fonts/Montserrat/Montserrat-BoldItalic.ttf",
+      weight: "700",
+      style: "italic",
+    },
+    {
+      path: "../public/fonts/Montserrat/Montserrat-Light.ttf",
+      weight: "300",
+      style: "normal",
+    }
+  ],
+  display: "swap",
+  variable: "--font-montserrat",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const rasa = localFont({
+  src: "../public/fonts/Rasa/Rasa-Regular.ttf",
+  display: "swap",
+  variable: "--font-rasa",
+});
+
+const taviraj = localFont({
+  src: "../public/fonts/Taviraj/Taviraj-Regular.ttf",
+  display: "swap",
+  variable: "--font-taviraj",
 });
 
 export const metadata: Metadata = {
@@ -21,9 +42,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${montserrat.variable} ${rasa.variable} ${taviraj.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <Header />
+        <Nav />
+        {children}
+      </body>
     </html>
   );
 }

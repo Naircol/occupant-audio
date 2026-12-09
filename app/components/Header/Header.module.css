@@ -1,0 +1,25 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100px;
+}
+
+.header h1 {
+  font-size: 42px;
+  font-family: var(--font-montserrat);
+  color: var(--occupant-teal-light);
+  font-style: italic;
+  font-weight: 700;
+  text-align: center;
+}
+
+.header h2 {
+  font-size: 24px;
+  font-family: var(--font-montserrat);
+  color: var(--occupant-teal-light);
+  font-style: normal;
+  font-weight: 300;
+  text-align: center;
+}

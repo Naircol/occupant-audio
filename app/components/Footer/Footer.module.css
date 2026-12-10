@@ -1,0 +1,21 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  width: 100%;
+}
+
+.text {
+  color: #666;
+  font-size: 0.7rem;
+}
+
+.freeStuff {    
+  color: var(--occupant-teal-light);
+  border: 1px solid var(--occupant-teal-light);
+  font-size: 0.7rem;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 4px;
+}

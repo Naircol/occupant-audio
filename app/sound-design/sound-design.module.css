@@ -1,0 +1,57 @@
+.heading {
+  display: flex;
+  justify-content: center;
+  font-family: var(--montserrat);
+  font-size: 2rem;
+  font-weight: bold;
+  margin-top: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.pageContent {
+  display: flex;
+  justify-content: center;
+  font-family: var(--montserrat);
+}
+
+.tabs {
+  font-family: var(--montserrat);
+  background-color: var(--background);
+}
+
+.tabsList {
+  background-color: var(--background);
+  border: 1px solid var(--occupant-teal-light);
+}
+
+.tabsTrigger {
+  font-family: var(--montserrat);
+  border: 2px solid var(--background);
+  cursor: pointer;
+}
+
+.tabsTrigger[data-active] {
+  background-color: var(--occupant-teal-mid);
+  border: 2px solid var(--occupant-teal-light);
+}
+
+.selectTrigger {
+  font-family: var(--montserrat);
+  border-bottom: 1px solid var(--occupant-teal-light);
+  margin-right: 0.5rem;
+  cursor: pointer;
+}
+.selectContent {
+    background-color: var(--background);
+    border: 1px solid var(--secondary-foreground);
+    color: var(--foreground);
+}
+
+.selectItem {   
+  font-family: var(--montserrat);
+  cursor: pointer;
+}
+
+.selectItem[data-selected] {
+  background-color: var(--occupant-teal-mid);
+}

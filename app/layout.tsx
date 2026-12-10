@@ -5,6 +5,7 @@ import localFont from "next/font/local";
 import Nav from "./components/Nav/Nav";
 import { JetBrains_Mono, Nunito_Sans } from "next/font/google";
 import { cn } from "@/lib/utils";
+import Footer from "./components/Footer/Footer";
 
 const nunitoSansHeading = Nunito_Sans({subsets:['latin'],variable:'--font-heading'});
 
@@ -62,7 +63,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <div style={{ width: "65px" }}>.......</div>
         </div>
         
-        {children}
+        <main className="flex flex-1 flex-col">{children}</main>
+        <Footer />
       </body>
     </html>
   );

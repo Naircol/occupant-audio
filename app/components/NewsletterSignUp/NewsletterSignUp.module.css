@@ -1,0 +1,44 @@
+.newsletterSignUp {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--secondary-foreground);
+    border-radius: 8px;
+    padding: 16px;
+    margin: 60px 12px;
+}
+
+.newsletterSignUp h3 {
+    font-family: var(--font-montserrat);
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--foreground);
+    margin-bottom: 24px;
+}
+
+.description {
+    font-family: var(--font-montserrat);
+    font-size: 14px;
+    color: var(--foreground);
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+.input {
+    padding: 8px;
+    margin-bottom: 16px;
+    margin-right: 20px;
+    border: 1px solid var(--foreground);
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.button {
+    padding: 8px 16px;
+    background-color: var(--occupant-teal-mid);
+    border: 1px solid var(--foreground);
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+}
